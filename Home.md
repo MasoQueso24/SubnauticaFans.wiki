@@ -1,1 +1,3 @@
-Welcome to the SubnauticaFans wiki!
+Welcome to the SubnauticaFans wiki
+
+HIGH SPOILER CHANCE!!
